@@ -10,7 +10,7 @@ export default [
                 id: 1,
                 speaker: "A",
                 japanese: "お客様、この度はシステムのエラーによりご迷惑をおかけし、誠に申し訳ございません。",
-                reading: "おきゃくさま、このた度はしすてむのエラーによりごめいわくをおかけし、まことに申し訳ございません。",
+                reading: "おきゃくさま、このたびはしすてむのエラーによりごめいわくをおかけし、まことに申し訳ございません。",
                 romaji: "okyakusama, kono tabi wa shisutemu no eraa ni yori gomeiwaku o okakeshi, makoto ni moshiwake gozaimasen.",
                 english: "Customer, we sincerely apologize for the inconvenience caused by the system error this time.",
                 vietnamese: "Thưa quý khách, chúng tôi thành thật xin lỗi vì đã gây phiền hà do lỗi hệ thống lần này.",
